@@ -1,16 +1,57 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Super Marché Grocery App
 
-Currently, two official plugins are available:
+## Project Description
+Super Marché Grocery is a mobile-first Progressive Web Application (PWA) developed using React, Vite, and Material UI.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application allows users to browse grocery products, search for products, view product details, and save their favourite products.
 
-## React Compiler
+## Live Application
+https://super-marche-grocery-app.netlify.app
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## GitHub Repository
+https://github.com/farhanasadia/super-marche-grocery-app
 
-## Expanding the Oxlint configuration
+## Features
+- Browse grocery products.
+- Search for products.
+- View individual product details.
+- Add and remove favourite products.
+- Save favourites using localStorage.
+- Responsive mobile-friendly interface.
+- Installable Progressive Web App.
+- Loading, error, and empty states.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Technologies Used
+- React
+- Vite
+- Material UI
+- React Router
+- JavaScript
+- CSS
+- DummyJSON Public API
+- Vite PWA Plugin
+
+## API
+https://dummyjson.com/products/category/groceries?limit=30
+
+The API provides sample product information and prices. These are demonstration products, not official Super Marché International inventory or prices.
+
+## Installation and Setup
+
+1. Clone the repository.
+2. Run npm install.
+3. Run npm run dev.
+4. Open the local URL displayed in the terminal.
+
+## Production Build
+Run:
+
+npm run build
+
+## Developer
+Farhana Islam Sadia
+
+Course: 420-207-TV
+Section: 90001
+Teacher: Mendel Jacks
